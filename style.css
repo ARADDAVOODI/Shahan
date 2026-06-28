@@ -1,0 +1,212 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Tahoma;
+}
+
+html, body{
+    width:100%;
+    height:100%;
+    overflow:hidden;
+}
+
+/* :rainbow: بک‌گراند متحرک واقعی */
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background: linear-gradient(270deg, #0b0f17, #1a1f2e, #0b0f17);
+    background-size:600% 600%;
+    animation: bgMove 12s ease infinite;
+}
+
+/* حرکت رنگ‌ها */
+@keyframes bgMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+/* :gem: کارت شیشه‌ای */
+.card-login{
+    width:900px;
+    height:500px;
+    display:flex;
+    border-radius:28px;
+    overflow:hidden;
+
+    background:rgba(255,255,255,0.06);
+    backdrop-filter: blur(25px);
+
+    box-shadow:
+        0 25px 60px rgba(0,0,0,0.7),
+        inset 0 0 0 1px rgba(255,255,255,0.08);
+
+    z-index:2;
+
+    /* :sparkles: انیمیشن رنگ ملایم */
+    animation: floatCard 6s ease-in-out infinite;
+}
+
+@keyframes floatCard{
+    0%{transform:translateY(0px);}
+    50%{transform:translateY(-10px);}
+    100%{transform:translateY(0px);}
+}
+
+/* LEFT */
+.left{
+    flex:1;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+
+    background:linear-gradient(135deg, rgba(124,58,237,0.25), rgba(37,99,235,0.15));
+    animation: leftGlow 8s ease infinite;
+}
+
+@keyframes leftGlow{
+    0%{filter:hue-rotate(0deg);}
+    50%{filter:hue-rotate(25deg);}
+    100%{filter:hue-rotate(0deg);}
+}
+
+/* لوگو */
+.logo{
+    width:85px;
+    height:85px;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:36px;
+
+    background:rgba(255,255,255,0.08);
+    box-shadow:
+        0 0 30px rgba(124,58,237,0.4),
+        0 0 60px rgba(37,99,235,0.3);
+
+    margin-bottom:20px;
+
+    animation: pulse 3s infinite;
+}
+
+@keyframes pulse{
+    0%{transform:scale(1);}
+    50%{transform:scale(1.1);}
+    100%{transform:scale(1);}
+}
+
+/* RIGHT */
+.right{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+form{
+    width:75%;
+}
+
+h3{
+    text-align:center;
+    color:white;
+    margin-bottom:25px;
+}
+
+/* inputs */
+.form-control{
+    height:45px;
+    border-radius:14px;
+    border:none;
+    background:rgba(255,255,255,0.08);
+    color:white;
+    transition:0.3s;
+}
+
+.form-control:focus{
+    background:rgba(255,255,255,0.15);
+    box-shadow:0 0 0 3px rgba(124,58,237,0.3);
+    transform:scale(1.02);
+    color:white;
+}
+
+/* button */
+.btn-custom{
+    width:100%;
+    height:46px;
+    border:none;
+    border-radius:14px;
+
+    background:linear-gradient(270deg,#7c3aed,#2563eb,#06b6d4);
+    background-size:400% 400%;
+    animation: btnMove 6s ease infinite;
+
+    color:white;
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+@keyframes btnMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.btn-custom:hover{
+    transform:translateY(-4px) scale(1.03);
+}
+/* :sparkles: فقط بهبود رنگ متن‌ها */
+
+/* متن سمت چپ */
+.left {
+    color: #eaf2ff;
+}
+
+.left h2 {
+    color: #ffffff;
+    text-shadow: 0 0 15px rgba(124,58,237,0.5);
+}
+
+.left p {
+    color: rgba(255,255,255,0.75);
+}
+
+/* عنوان فرم */
+h3 {
+    color: #eaf2ff;
+    text-shadow: 0 0 10px rgba(37,99,235,0.4);
+}
+
+/* لیبل‌های فرم Bootstrap */
+.form-label {
+    color: rgba(255,255,255,0.8);
+}
+
+/* متن داخل input */
+.form-control {
+    color: #f1f5f9;
+}
+
+.form-control::placeholder {
+    color: rgba(255,255,255,0.45);
+}
+
+/* وقتی فوکوس میشه */
+.form-control:focus {
+    color: #ffffff;
+}
+
+/* اگر خواستی دکمه هم خوشگل‌تر بشه (فقط متنش) */
+.btn-custom {
+    color: #ffffff;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
