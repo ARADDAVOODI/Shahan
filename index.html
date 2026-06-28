@@ -31,26 +31,38 @@
     <!-- RIGHT -->
     <div class="right">
 
-        <form>
+        <form id="form">
 
             <h3>ثبت‌نام</h3>
 
             <div class="mb-3">
                 <label class="form-label">نام و نام خانوادگی</label>
-                <input type="text" class="form-control" placeholder="مثلاً علی رضایی">
+                <input
+                    id="name"
+                    type="text"
+                    class="form-control"
+                    placeholder="مثلاً علی رضایی">
             </div>
 
             <div class="mb-3">
                 <label class="form-label">کد دانش‌آموزی</label>
-                <input type="text" class="form-control" placeholder="123456">
+                <input
+                    id="phone"
+                    type="text"
+                    class="form-control"
+                    placeholder="123456">
             </div>
 
             <div class="mb-4">
                 <label class="form-label">ایمیل</label>
-                <input type="email" class="form-control" placeholder="example@gmail.com">
+                <input
+                    id="email"
+                    type="email"
+                    class="form-control"
+                    placeholder="example@gmail.com">
             </div>
 
-            <button class="btn-custom" type="submit">
+            <button class="btn btn-primary w-100" type="submit">
                 ثبت‌نام
             </button>
 
@@ -59,6 +71,8 @@
     </div>
 
 </div>
+
+<script src="script.js"></script>
 
 </body>
 </html>
